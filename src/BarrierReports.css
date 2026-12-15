@@ -1,0 +1,523 @@
+.barrier-page {
+    width: 100%;
+    color: #f2f7f3;
+    animation: barrierFadeIn 0.5s ease;
+}
+
+@keyframes barrierFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.barrier-heading {
+    margin-bottom: 30px;
+}
+
+.barrier-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #9bd8b4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.barrier-heading h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(27px, 3vw, 36px);
+    margin: 0 0 9px;
+    font-weight: 700;
+}
+
+.barrier-heading p {
+    color: #9aafa2;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.barrier-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.barrier-form,
+.barrier-info-panel {
+    background: linear-gradient(145deg,
+            rgba(22, 48, 36, 0.94),
+            rgba(12, 31, 23, 0.96));
+    border: 1px solid rgba(151, 203, 165, 0.13);
+    border-radius: 20px;
+    padding: 27px;
+}
+
+.form-section-title {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #a5e2b9;
+    margin-bottom: 27px;
+}
+
+.form-section-title h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 19px;
+    color: #f0f7f1;
+    margin: 0;
+}
+
+.barrier-form>label {
+    display: block;
+    color: #d6e5d9;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 21px 0 10px;
+}
+
+.barrier-form select,
+.barrier-form textarea,
+.barrier-location-input input {
+    width: 100%;
+    box-sizing: border-box;
+    background: rgba(4, 19, 13, 0.65);
+    border: 1px solid rgba(164, 203, 173, 0.17);
+    border-radius: 10px;
+    color: #f1f7f2;
+    padding: 13px 14px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.barrier-form select:focus,
+.barrier-form textarea:focus,
+.barrier-location-input:focus-within {
+    border-color: #72c993;
+    box-shadow: 0 0 0 3px rgba(91, 190, 124, 0.09);
+}
+
+.barrier-form select option {
+    background: #10251a;
+    color: white;
+}
+
+.barrier-form textarea {
+    resize: vertical;
+    min-height: 110px;
+    line-height: 1.6;
+}
+
+.barrier-form textarea::placeholder,
+.barrier-location-input input::placeholder {
+    color: #718679;
+}
+
+.severity-options {
+    display: flex;
+    gap: 11px;
+}
+
+.severity-option {
+    flex: 1;
+    padding: 11px;
+    border-radius: 9px;
+    border: 1px solid rgba(164, 203, 173, 0.17);
+    background: rgba(4, 19, 13, 0.5);
+    color: #a8b9ad;
+    cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.severity-option.selected.low {
+    color: #9ce4b3;
+    border-color: #53b979;
+    background: rgba(53, 185, 111, 0.13);
+}
+
+.severity-option.selected.medium {
+    color: #f5d18c;
+    border-color: #d6a64c;
+    background: rgba(214, 166, 76, 0.13);
+}
+
+.severity-option.selected.high {
+    color: #ff9c91;
+    border-color: #e56a5e;
+    background: rgba(229, 106, 94, 0.13);
+}
+
+.severity-option:hover {
+    border-color: rgba(133, 206, 153, 0.55);
+}
+
+.barrier-location-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(4, 19, 13, 0.65);
+    border: 1px solid rgba(164, 203, 173, 0.17);
+    border-radius: 10px;
+    padding-left: 13px;
+    color: #8ed6a6;
+}
+
+.barrier-location-input input {
+    border: none;
+    background: transparent;
+    box-shadow: none !important;
+}
+
+.detect-location-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    background: transparent;
+    border: 1px solid rgba(123, 200, 147, 0.3);
+    color: #9de0b2;
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.detect-location-btn:hover {
+    background: rgba(83, 185, 121, 0.1);
+}
+
+.location-success {
+    color: #8de2a8;
+    font-size: 12px;
+    margin-top: 9px;
+}
+
+.photo-upload {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-height: 75px;
+    padding: 15px;
+    border: 1px dashed rgba(133, 196, 150, 0.4);
+    border-radius: 12px;
+    color: #a6dcb5 !important;
+    background: rgba(5, 22, 14, 0.45);
+    cursor: pointer;
+    font-size: 12px !important;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.photo-upload:hover {
+    background: rgba(74, 155, 100, 0.1);
+    border-color: #83d69b;
+}
+
+.submit-barrier-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 26px;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    color: #092014;
+    background: linear-gradient(110deg, #9be2ad, #55bd80);
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.submit-barrier-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(83, 185, 121, 0.2);
+}
+
+.barrier-info-panel {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(90, 174, 116, 0.16), transparent 45%),
+        linear-gradient(145deg, #173c2a, #0d261a);
+}
+
+.info-icon {
+    width: 57px;
+    height: 57px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: rgba(137, 216, 158, 0.13);
+    color: #a3e4b6;
+    margin-bottom: 25px;
+}
+
+.barrier-info-panel h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 0 0 13px;
+}
+
+.barrier-info-panel>p {
+    color: #a9bfb0;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.info-divider {
+    height: 1px;
+    background: rgba(169, 210, 178, 0.15);
+    margin: 26px 0;
+}
+
+.info-point {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #c7dfce;
+    font-size: 13px;
+    margin: 18px 0;
+}
+
+.info-point svg {
+    color: #8ed6a6;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .barrier-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .barrier-form,
+    .barrier-info-panel {
+        padding: 19px;
+    }
+
+    .severity-options {
+        gap: 7px;
+    }
+
+    .severity-option {
+        padding: 10px 5px;
+    }
+}
+
+/* Hyderabad barrier location map */
+
+.barrier-map-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 14px;
+    margin-bottom: 12px;
+    min-height: 48px;
+    background: rgba(4, 19, 13, 0.75);
+    border: 1px solid rgba(164, 203, 173, 0.2);
+    border-radius: 10px;
+    color: #91d6a7;
+    z-index: 500;
+}
+
+.barrier-map-search:focus-within {
+    border-color: #72c993;
+}
+
+.barrier-map-search input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font: inherit;
+    font-size: 13px;
+}
+
+.barrier-map-search input::placeholder {
+    color: #718679;
+}
+
+.barrier-search-loading {
+    font-size: 11px;
+    color: #9bd8b4;
+}
+
+.barrier-suggestions {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    max-height: 230px;
+    overflow-y: auto;
+    background: #10271b;
+    border: 1px solid rgba(151, 203, 165, 0.25);
+    border-radius: 11px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+}
+
+.barrier-suggestions button {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 12px 14px;
+    border: none;
+    border-bottom: 1px solid rgba(151, 203, 165, 0.1);
+    background: transparent;
+    color: #a5dfb6;
+    text-align: left;
+    cursor: pointer;
+}
+
+.barrier-suggestions button:hover {
+    background: rgba(112, 201, 147, 0.12);
+}
+
+.barrier-suggestions button span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.barrier-suggestions strong {
+    color: #eff8f0;
+    font-size: 12px;
+}
+
+.barrier-suggestions small {
+    color: #94aa99;
+    font-size: 11px;
+}
+
+.barrier-map-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 14px 0 10px;
+    flex-wrap: wrap;
+}
+
+.barrier-map-toolbar span,
+.barrier-map-toolbar button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #a9d9b6;
+    font-size: 12px;
+}
+
+.barrier-map-toolbar button {
+    padding: 9px 12px;
+    border: 1px solid rgba(123, 200, 147, 0.3);
+    border-radius: 8px;
+    background: rgba(83, 185, 121, 0.08);
+    cursor: pointer;
+}
+
+.barrier-map-toolbar button:hover {
+    background: rgba(83, 185, 121, 0.17);
+}
+
+.barrier-map-container {
+    height: 390px;
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(151, 203, 165, 0.22);
+    position: relative;
+    z-index: 1;
+}
+
+.barrier-map {
+    height: 100%;
+    width: 100%;
+    background: #dce5df;
+}
+
+.barrier-map .leaflet-control-attribution {
+    font-size: 9px;
+}
+
+.selected-location {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 13px;
+    border-radius: 10px;
+    background: rgba(4, 19, 13, 0.55);
+    border: 1px solid rgba(164, 203, 173, 0.12);
+    color: #e3eee5;
+}
+
+.selected-location>svg {
+    color: #8ed6a6;
+    flex-shrink: 0;
+}
+
+.selected-location div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.selected-location strong {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.selected-location small {
+    color: #8da596;
+    font-size: 11px;
+}
+
+.selected-location.has-location {
+    border-color: rgba(112, 201, 147, 0.35);
+    background: rgba(67, 150, 91, 0.09);
+}
+
+@media (max-width: 600px) {
+    .barrier-map-container {
+        height: 300px;
+    }
+
+    .barrier-map-toolbar {
+        align-items: flex-start;
+    }
+}
+
+.submit-barrier-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
